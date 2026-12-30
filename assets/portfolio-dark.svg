@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" role="img" aria-label="A street scene with boxes drawn around a vehicle, a pedestrian and a traffic signal">
+<style>
+@keyframes drift{to{transform:translateX(-480px)}}
+@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+.tw0{animation:twinkle 3.1s ease-in-out infinite}.tw1{animation:twinkle 4.3s ease-in-out -1.4s infinite}.tw2{animation:twinkle 5.7s ease-in-out -3s infinite}
+.sky0{animation:drift 72s linear infinite}
+.sky1{animation:drift 45.6s linear infinite}
+.sky2{animation:drift 28.8s linear infinite}
+text{font:600 19px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#f0f6fc}
+.m{fill:#9da7b3;font-weight:400}
+.base{fill:none;stroke:#4b535d;stroke-width:2.5;stroke-linecap:round}
+.node{fill:#0d1117;stroke:#4b535d;stroke-width:2.5}
+.ok{fill:none;stroke:#3fb950;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.b{fill:none;stroke:#3fb950;stroke-width:3;stroke-dasharray:1}
+.s{font-size:17px;fill:#3fb950;text-anchor:middle}
+@keyframes b0{0%,6%{stroke-dashoffset:1;opacity:1}17%,91%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes t0{0%,16%{opacity:0}19%,91%{opacity:1}97%,100%{opacity:0}}
+.b0{stroke:#4fd1e0;animation:b0 9s ease-in-out infinite}
+.t0{fill:#4fd1e0;animation:t0 9s linear infinite}
+@keyframes b1{0%,22%{stroke-dashoffset:1;opacity:1}33%,91%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes t1{0%,32%{opacity:0}35%,91%{opacity:1}97%,100%{opacity:0}}
+.b1{stroke:#ff7eb6;animation:b1 9s ease-in-out infinite}
+.t1{fill:#ff7eb6;animation:t1 9s linear infinite}
+@keyframes b2{0%,38%{stroke-dashoffset:1;opacity:1}49%,91%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes t2{0%,48%{opacity:0}51%,91%{opacity:1}97%,100%{opacity:0}}
+.b2{stroke:#f2b84b;animation:b2 9s ease-in-out infinite}
+.t2{fill:#f2b84b;animation:t2 9s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="c"><rect width="480" height="210" rx="0"/></clipPath>
+<g clip-path="url(#c)">
+<defs><radialGradient id="g0"><stop offset="0" stop-color="#cfe3ff" stop-opacity=".75"/><stop offset=".35" stop-color="#cfe3ff" stop-opacity=".2"/><stop offset="1" stop-color="#cfe3ff" stop-opacity="0"/></radialGradient><radialGradient id="g1"><stop offset="0" stop-color="#4fd1e0" stop-opacity=".75"/><stop offset=".35" stop-color="#4fd1e0" stop-opacity=".2"/><stop offset="1" stop-color="#4fd1e0" stop-opacity="0"/></radialGradient><radialGradient id="g2"><stop offset="0" stop-color="#b69cff" stop-opacity=".75"/><stop offset=".35" stop-color="#b69cff" stop-opacity=".2"/><stop offset="1" stop-color="#b69cff" stop-opacity="0"/></radialGradient><radialGradient id="g3"><stop offset="0" stop-color="#f2b84b" stop-opacity=".75"/><stop offset=".35" stop-color="#f2b84b" stop-opacity=".2"/><stop offset="1" stop-color="#f2b84b" stop-opacity="0"/></radialGradient><radialGradient id="g4"><stop offset="0" stop-color="#ff7eb6" stop-opacity=".75"/><stop offset=".35" stop-color="#ff7eb6" stop-opacity=".2"/><stop offset="1" stop-color="#ff7eb6" stop-opacity="0"/></radialGradient></defs><g opacity="0.55"><g class="sky0"><g id="l0"><g class="tw1"><circle cx="3" cy="135.2" r="0.9" fill="#4fd1e0"/></g><g class="tw2"><circle cx="381.4" cy="36.6" r="0.9" fill="#4fd1e0"/></g><g class="tw1"><circle cx="184.4" cy="42.8" r="0.9" fill="#b69cff"/></g><g class="tw2"><circle cx="396.5" cy="164.8" r="0.9" fill="#4fd1e0"/></g><g class="tw0"><circle cx="276.7" cy="189.7" r="0.9" fill="#cfe3ff"/></g><g class="tw1"><circle cx="449.4" cy="92.1" r="0.9" fill="#ffffff"/></g><g class="tw0"><circle cx="264.8" cy="108" r="0.9" fill="#ff7eb6"/></g><g class="tw1"><circle cx="444.9" cy="61.1" r="0.9" fill="#ffffff"/></g><g class="tw1"><circle cx="157.6" cy="34" r="0.9" fill="#cfe3ff"/></g><g class="tw2"><circle cx="144.1" cy="108.1" r="0.9" fill="#ffffff"/></g><g class="tw2"><circle cx="111.3" cy="98.6" r="0.9" fill="#ff7eb6"/></g><g class="tw1"><circle cx="374.8" cy="168.7" r="0.9" fill="#f2b84b"/></g><g class="tw1"><circle cx="256.4" cy="76.5" r="0.9" fill="#ffffff"/></g><g class="tw2"><circle cx="96.6" cy="29.2" r="0.9" fill="#cfe3ff"/></g><g class="tw2"><circle cx="177.1" cy="79" r="0.9" fill="#ffffff"/></g><g class="tw1"><circle cx="57.9" cy="41.4" r="0.9" fill="#f2b84b"/></g></g><use href="#l0" x="480"/></g></g><g opacity="0.8"><g class="sky1"><g id="l1"><g class="tw1"><circle cx="232.3" cy="136.8" r="1.4" fill="#ffffff"/></g><g class="tw1"><circle cx="399.9" cy="106.4" r="1.4" fill="#b69cff"/></g><g class="tw1"><circle cx="22" cy="36.8" r="1.4" fill="#ff7eb6"/></g><g class="tw0"><circle cx="313.5" cy="139.3" r="1.4" fill="#f2b84b"/></g><g class="tw1"><circle cx="386.3" cy="102.3" r="1.4" fill="#f2b84b"/></g><g class="tw0"><circle cx="315.9" cy="48" r="1.4" fill="#b69cff"/></g><g class="tw1"><circle cx="472.6" cy="155.1" r="1.4" fill="#4fd1e0"/></g><g class="tw2"><circle cx="172.4" cy="82.2" r="1.4" fill="#ff7eb6"/></g></g><use href="#l1" x="480"/></g></g><g opacity="1"><g class="sky2"><g id="l2"><g class="tw0"><circle cx="96.1" cy="166.6" r="10" fill="url(#g0)"/><circle cx="96.1" cy="166.6" r="1.9" fill="#ffffff"/></g><g class="tw1"><circle cx="362.3" cy="168.6" r="10" fill="url(#g0)"/><circle cx="362.3" cy="168.6" r="1.9" fill="#ffffff"/></g><g class="tw0"><circle cx="129" cy="59.4" r="10" fill="url(#g4)"/><circle cx="129" cy="59.4" r="1.9" fill="#ff7eb6"/></g></g><use href="#l2" x="480"/></g></g>
+<path class="base" d="M16 168H464"/>
+<path class="node" d="M58 157V133Q58 124 72 121L90 99H136L156 121Q174 124 174 134V157Z"/><path class="base" d="M84 121H156M112 99V121"/><circle class="node" cx="86" cy="157" r="12"/><circle class="node" cx="146" cy="157" r="12"/>
+<circle class="node" cx="262" cy="97" r="9"/><path class="base" d="M262 107V138L250 167M262 138L274 167M247 130L262 114L277 130"/>
+<path class="base" d="M390 168V88"/><rect class="node" x="376" y="26" width="28" height="64" rx="6"/><circle class="node" cx="390" cy="40" r="6"/><circle class="node" cx="390" cy="58" r="6"/><circle cx="390" cy="76" r="7" fill="#3fb950"/><path class="b b0" pathLength="1" d="M44 88h144v86h-144z"/><text class="s t0" x="116" y="196">vehicle</text><path class="b b1" pathLength="1" d="M232 80h60v94h-60z"/><text class="s t1" x="262" y="196">pedestrian</text><path class="b b2" pathLength="1" d="M364 16h52v158h-52z"/><text class="s t2" x="390" y="196">signal</text>
+</g>
+</svg>
